@@ -6,3 +6,4 @@ lightgbm==4.7.0
 xgboost==3.2.0
 tldextract==5.4.0
 joblib==1.6.0
+matplotlib==3.10.9

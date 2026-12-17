@@ -32,7 +32,9 @@ wp3/
   rest_run.py               encoded-URL subsets, alternative groupings, source-corpus identification, K = 64
   grouping_label.py         coarser grouping by domain label without suffix
 summarize.py                rebuilds every summary table from the per-seed rows; --check compares with results/
-results/                    reference outputs from the runs reported in the paper
+figures/make_figures.py     draws the design, decomposition, calibration-budget and reliability figures
+results/                    reference outputs from the runs reported in the paper, including
+                            wp3/selected_hyperparameters.csv (configuration chosen for each of the 819 fitted models)
 run_all.sh                  the whole pipeline in order
 ```
 
@@ -88,8 +90,9 @@ python wp3/wp6_analyze.py
 python wp3/rest_run.py
 python wp3/grouping_label.py
 
-# 5. Summary tables
+# 5. Summary tables and figures
 python summarize.py --check
+python figures/make_figures.py
 ```
 
 `build_corpus.py` reproduces the corpus row for row; `verify_splits.py` checks this with a SHA-256 fingerprint before any model is trained, because the split file indexes rows of that corpus. The training scripts (`run_wp3.py`, `boot_wp3.py`, `ablate/run_ablate.py`, `wp6_run.py`) skip seeds whose output file already exists, so an interrupted run can be resumed.
@@ -114,12 +117,16 @@ The full pipeline took about 4–5 hours on a 2-core machine with 4 GB of memory
 | Encoded URLs | `rest/obfuscation_rates.csv`, `rest/obfuscation_subset_rows.csv` |
 | Alternative groupings | `rest/grouping_alt_rows.csv`, `rest/grouping_label_rows.csv` |
 | Source-corpus identification | `rest/source_id_rows.csv`, `rest/source_id_confusion_rep0.json` |
+| Selected hyperparameters, inner-CV scores, source thresholds | `wp3/selected_hyperparameters.csv` |
+| Figures (design, decomposition, calibration budget, reliability) | `figures/make_figures.py` |
 
 Abbreviations: PHI = PhiUSIIL, DEP = DEPHIDES, PDD = Sahingoz et al. corpus; `train = REF` is the in-domain reference trained on the target's REF part. Thresholds: `t0.5` default, `t_source` optimal on source out-of-fold predictions, `t_cal1pct` chosen on 1% labelled target URLs from CAL (20 draws), `t_oracle` optimal on EVAL.
 
 ## Notes
 
 - The EVAL / CAL / REF assignment was generated once and is distributed as `wp3/splits_domain_5seed.csv.xz`; `verify_splits.py` checks its defining properties (domain-disjoint parts, no registered domain shared with the other two corpora, recorded sizes).
+- Per-URL predicted probabilities on EVAL and CAL are written by `run_wp3.py` to `wp3/out/wp3_<target>_seed<s>.npz` (about 100 MB in total) and are not stored in the repository.
+- The reliability figure reads the binned values used in the paper from `figures/reliability_bins.csv`; `python figures/make_figures.py --bins` recomputes them from the seed-0 predictions with a fixed draw of 1,000 CAL URLs, which gives a close but not identical curve because the CAL draw differs.
 - Some comments and docstrings in the experiment scripts are in Indonesian.
 - No temporal evaluation is included: none of the three corpora records collection dates.
 
