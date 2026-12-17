@@ -1,0 +1,12 @@
+data/raw/
+work/
+wp3/out/
+wp3/wp6/
+wp3/rest/
+wp3/ablate/*.npz
+wp3/ablate/*.csv
+*.pkl
+__pycache__/
+.venv/
+.DS_Store
+Icon?
