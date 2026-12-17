@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "Code for: Construction Artifacts and Cross-Corpus Failure of Lexical Phishing URL Classifiers: A Leakage-Aware Re-Evaluation on Three Public Corpora"
+authors:
+  - family-names: Lubis
+    given-names: Arif Ridho
+    affiliation: Politeknik Negeri Medan
+  - family-names: Sulistianingsih
+    given-names: Indri
+    affiliation: Politeknik Negeri Medan
+  - family-names: Sanjaya
+    given-names: Donny
+license: MIT
+version: 1.0.0
+date-released: 2026-12-18
