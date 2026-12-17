@@ -1,0 +1,75 @@
+       percent  base64_like   hex32  ip_host     any       n
+src y                                                       
+DEP 0   0.0476       0.0000  0.0111   0.0000  0.0564   83403
+    1   0.0372       0.1219  0.2209   0.0449  0.3123   66597
+PDD 0   0.0364       0.0741  0.0013   0.0000  0.1049   29906
+    1   0.0292       0.0821  0.1256   0.0071  0.2081   21855
+PHI 0   0.0000       0.0000  0.0000   0.0000  0.0000  134807
+    1   0.0089       0.0000  0.0183   0.0062  0.0257   96936
+R2.4 done
+R1.13 done
+srcid 0 both RAW 0.7734
+srcid 0 both NOCUE 0.7236
+srcid 0 both NORM 0.7263
+srcid 0 both HOST 0.4395
+srcid 0 legit RAW 0.8373
+srcid 0 legit NOCUE 0.7995
+srcid 0 legit NORM 0.7764
+srcid 0 legit HOST 0.4398
+srcid 0 phish RAW 0.7567
+srcid 0 phish NOCUE 0.7155
+srcid 0 phish NORM 0.7142
+srcid 0 phish HOST 0.5063
+srcid 1 both RAW 0.7765
+srcid 1 both NOCUE 0.7259
+srcid 1 both NORM 0.7236
+srcid 1 both HOST 0.4345
+srcid 1 legit RAW 0.8369
+srcid 1 legit NOCUE 0.7958
+srcid 1 legit NORM 0.7849
+srcid 1 legit HOST 0.4348
+srcid 1 phish RAW 0.7576
+srcid 1 phish NOCUE 0.7095
+srcid 1 phish NORM 0.7042
+srcid 1 phish HOST 0.5035
+srcid 2 both RAW 0.7773
+srcid 2 both NOCUE 0.7256
+srcid 2 both NORM 0.7264
+srcid 2 both HOST 0.4423
+srcid 2 legit RAW 0.8489
+srcid 2 legit NOCUE 0.8029
+srcid 2 legit NORM 0.7867
+srcid 2 legit HOST 0.4403
+srcid 2 phish RAW 0.7604
+srcid 2 phish NOCUE 0.7143
+srcid 2 phish NORM 0.7091
+srcid 2 phish HOST 0.5125
+R1.16 done
+K64 PDD 0 PHI 0.3385 26.3
+K64 PDD 0 DEP 0.7422 50.2
+K64 PDD 0 REF 0.8637 52.8
+K64 PDD 1 PHI 0.3153 23.9
+K64 PDD 1 DEP 0.6787 49.4
+K64 PDD 1 REF 0.8936 52.0
+K64 PDD 2 PHI 0.3167 29.0
+K64 PDD 2 DEP 0.6799 54.5
+K64 PDD 2 REF 0.8998 55.7
+K64 PHI 0 DEP 0.8958 109.7
+K64 PHI 0 PDD 0.8201 111.7
+K64 PHI 0 REF 0.9988 77.6
+K64 PHI 1 DEP 0.8892 116.0
+K64 PHI 1 PDD 0.8753 116.9
+K64 PHI 1 REF 0.9983 75.4
+K64 PHI 2 DEP 0.8545 119.3
+K64 PHI 2 PDD 0.8446 123.9
+K64 PHI 2 REF 0.9987 84.5
+K64 DEP 0 PHI 0.3305 80.6
+K64 DEP 0 PDD 0.858 116.6
+K64 DEP 0 REF 0.9282 119.7
+K64 DEP 1 PHI 0.3267 80.4
+K64 DEP 1 PDD 0.862 124.3
+K64 DEP 1 REF 0.9309 127.7
+K64 DEP 2 PHI 0.3302 87.0
+K64 DEP 2 PDD 0.8603 125.2
+K64 DEP 2 REF 0.9296 120.0
+DONE
