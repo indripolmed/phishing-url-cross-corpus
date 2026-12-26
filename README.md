@@ -2,7 +2,7 @@
 
 Code, data splits and result tables for the article
 
-> A. R. Lubis, I. Sulistianingsih and D. Sanjaya, "Construction Artifacts and Cross-Corpus Failure of Lexical Phishing URL Classifiers: A Leakage-Aware Re-Evaluation on Three Public Corpora," submitted to *IEEE Access* (manuscript Access-2026-57591).
+> A. R. Lubis, I. Sulistianingsih and D. Sanjaya, "Construction Artifacts and Cross-Corpus Failure of Lexical Phishing URL Classifiers: A Leakage-Aware Re-Evaluation on Three Public Corpora," submitted to *IEEE Access* (manuscript Access-2026-68302, a resubmission of Access-2026-57591).
 
 The repository reproduces every number in the revised manuscript from the three public corpora, which are downloaded at pinned versions and checked against SHA-256 checksums. The raw corpora are not redistributed here.
 
